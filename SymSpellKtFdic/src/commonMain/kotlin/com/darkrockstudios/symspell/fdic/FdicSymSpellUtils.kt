@@ -7,11 +7,17 @@ import com.darkrockstudios.symspellkt.common.DictionaryItem
 import kotlinx.coroutines.yield
 import okio.Path
 
+/**
+ * Reads the `.fdic` file at [path] and loads its terms and frequencies into this dictionary.
+ */
 suspend fun DictionaryHolder.loadFdicFile(path: Path) {
 	val dictionary = FrequencyDictionaryIO.readFdic(path.toString())
 	addAllToDictionary(dictionary)
 }
 
+/**
+ * Decodes `.fdic` data from [byteArray] and loads its terms and frequencies into this dictionary.
+ */
 suspend fun DictionaryHolder.loadFdicFile(byteArray: ByteArray) {
 	val dictionary = FrequencyDictionaryIO.readFdic(byteArray)
 	addAllToDictionary(dictionary)

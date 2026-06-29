@@ -8,6 +8,7 @@ kotlinxCoroutines = "1.9.0"
 kotlinxSerializationJson = "1.8.1"
 mordant = "3.0.1"
 nexus-publish = "2.0.0"
+dokka = "2.2.0"
 android-minSdk = "26"
 android-compileSdk = "34"
 compose = "1.7.1"
@@ -61,3 +62,4 @@ kotlin-powerassert = { id = "org.jetbrains.kotlin.plugin.power-assert", version.
 compose = { id = "org.jetbrains.compose", version.ref = "compose" }
 compose-compiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
 kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
+dokka = { id = "org.jetbrains.dokka", version.ref = "dokka" }

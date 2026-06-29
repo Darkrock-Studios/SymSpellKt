@@ -19,5 +19,8 @@ dependencyResolutionManagement {
     }
 }
 
+// Distinct from the ":SymSpellKt" module so Dokka aggregation doesn't conflate the two.
+rootProject.name = "SymSpellKtLibraries"
+
 include(":SymSpellKt", ":sampleCompose")
 include(":Fdic", ":FdicCli", ":SymSpellKtFdic")

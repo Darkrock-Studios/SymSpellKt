@@ -1,59 +1,40 @@
 package com.darkrockstudios.symspellkt.common
 
 /**
- * SpellCheckSetting contains all the setting used by [SpellChecker]
+ * SpellCheckSetting contains all the setting used by [com.darkrockstudios.symspellkt.api.SpellChecker]
+ *
+ * @property verbosity how many suggestions a lookup returns (default [Verbosity.Closest]).
+ * @property topK limit on the number of suggestions returned.
+ * @property lowerCaseTerms whether terms are lowercased before indexing and lookup.
+ * @property maxEditDistance maximum edit distance used for lookups.
+ * @property prefixLength length of word prefixes used when generating deletes.
+ * @property countThreshold minimum frequency for a word to be considered a correct spelling.
+ * @property maxLength longest term length seen; grown automatically as words are added.
+ * @property bigramCountMin smallest bigram frequency seen; tracked automatically.
+ * @property ignoreUnknown keep the original word in the result set when no suggestions are found.
+ * @property editFactor factor used to derive a word's max possible edit distance from its length.
+ * @property doKeySplit whether multi-word keys are split and stored as bigrams.
+ * @property keySplitRegex regex used to split keys into words.
  */
 data class SpellCheckSettings(
-	/**
-	 * Default verbosity [Verbosity]
-	 * (default Closest)
-	 */
 	val verbosity: Verbosity = Verbosity.Closest,
 
-	/**
-	 * limit suggestion list to topK entries
-	 * limits result to n entries
-	 */
 	val topK: Int = 10,
 
-	/**
-	 * true if the spellchecker should lowercase terms
-	 */
 	val lowerCaseTerms: Boolean = true,
 
-	/**
-	 * Maximum edit distance for doing lookups.
-	 * (default 2.0)
-	 */
 	val maxEditDistance: Double = 2.0,
 
-	/**
-	 * The length of word prefixes used for spell checking.
-	 * (default 7)
-	 */
 	val prefixLength: Int = 7,
 
-	/**
-	 * The minimum frequency count for dictionary words to be considered correct spellings.
-	 * (default 1)
-	 */
 	val countThreshold: Long = 1,
 
-	/**
-	 * Max keywordLength;
-	 */
 	var maxLength: Int = Int.MAX_VALUE,
 
 	var bigramCountMin: Double = Double.MAX_VALUE,
 
-	/**
-	 * Ignore the word in result set, if suggestions are empty
-	 */
 	val ignoreUnknown: Boolean = true,
 
-	/**
-	 * Edit Factor to compute max edit distance possible for a word.
-	 */
 	val editFactor: Double = 0.3,
 
 	val doKeySplit: Boolean = true,

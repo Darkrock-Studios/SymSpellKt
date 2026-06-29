@@ -10,3 +10,6 @@ local.properties
 xcuserdata
 .kotlin
 /SymSpellKt/benchmark_results/*
+
+# Generated Dokka API docs; published to the ghpages branch by deploy-docs.yml, not committed to main.
+/docs/api/

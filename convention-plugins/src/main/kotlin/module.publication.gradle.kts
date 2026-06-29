@@ -18,7 +18,7 @@ publishing {
         pom {
             name.set("Symspell Kt")
             description.set("A Kotlin Multiplatform implementation of the SymSpell Spell Checking algorithm.")
-            url.set("https://github.com/Wavesonics/SymSpellKt")
+            url.set("https://github.com/Darkrock-Studios/SymSpellKt")
 
             licenses {
                 license {
@@ -28,12 +28,12 @@ publishing {
             }
             issueManagement {
                 system.set("Github")
-                url.set("https://github.com/Wavesonics/SymSpellKt/issues")
+                url.set("https://github.com/Darkrock-Studios/SymSpellKt/issues")
             }
             scm {
-                connection.set("scm:git:git://github.com/Wavesonics/SymSpellKt.git")
-                developerConnection.set("scm:git:ssh://github.com/Wavesonics/SymSpellKt.git")
-                url.set("https://github.com/Wavesonics/SymSpellKt")
+                connection.set("scm:git:git://github.com/Darkrock-Studios/SymSpellKt.git")
+                developerConnection.set("scm:git:ssh://github.com/Darkrock-Studios/SymSpellKt.git")
+                url.set("https://github.com/Darkrock-Studios/SymSpellKt")
             }
             developers {
                 developer {

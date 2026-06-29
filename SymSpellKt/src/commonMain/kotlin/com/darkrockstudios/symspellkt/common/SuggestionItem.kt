@@ -1,17 +1,15 @@
 package com.darkrockstudios.symspellkt.common
 
+/**
+ * A spelling suggestion, ordered by edit distance then frequency.
+ *
+ * @property term the suggested correctly spelled word.
+ * @property distance edit distance between the searched-for word and this suggestion.
+ * @property frequency frequency of the suggestion in the dictionary (how common the word is).
+ */
 data class SuggestionItem(
-	/**
-	 * The suggested correctly spelled word.
-	 */
 	val term: String,
-	/**
-	 * Edit distance between searched for word and suggestion.
-	 */
 	var distance: Double,
-	/**
-	 * Frequency of suggestion in the dictionary (a measure of how common the word is).
-	 */
 	val frequency: Double
 ) : Comparator<SuggestionItem?>, Comparable<SuggestionItem?> {
 	/**

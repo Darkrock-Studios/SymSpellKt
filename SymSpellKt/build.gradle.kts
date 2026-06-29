@@ -7,6 +7,19 @@ plugins {
 	alias(libs.plugins.android.library)
 	alias(libs.plugins.kotlin.serialization)
 	id("module.publication")
+	alias(libs.plugins.dokka)
+}
+
+dokka {
+	moduleName.set("SymSpellKt")
+	dokkaSourceSets.configureEach {
+		includes.from("Module.md")
+		sourceLink {
+			localDirectory.set(rootDir)
+			remoteUrl("https://github.com/Darkrock-Studios/SymSpellKt/blob/main")
+			remoteLineSuffix.set("#L")
+		}
+	}
 }
 
 kotlin {

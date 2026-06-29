@@ -1,0 +1,74 @@
+name: Deploy Docs
+
+# Builds the Dokka API docs and publishes them to docs/api on the `ghpages` branch, which GitHub
+# Pages serves. The Compose-web demo at the site root is left untouched.
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deploy-docs
+  cancel-in-progress: false
+
+jobs:
+  docs:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/cache@v4
+        with:
+          path: ~/.konan
+          key: ${{ runner.os }}-konan-${{ hashFiles('**/*.gradle.kts', 'gradle/libs.versions.toml') }}
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Grant execute permission for gradlew
+        run: chmod +x gradlew
+
+      - name: Build API docs
+        run: ./gradlew :dokkaGenerate --no-daemon --stacktrace
+
+      - name: Publish docs/api to the ghpages branch
+        run: |
+          set -euo pipefail
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # Check out the publishing branch in a separate worktree so the freshly generated
+          # docs/api in the build checkout is left untouched.
+          git fetch origin ghpages
+          git worktree add "$RUNNER_TEMP/ghpages" ghpages
+
+          # Replace only the API docs; leave the Compose-web demo and everything else in place.
+          rm -rf "$RUNNER_TEMP/ghpages/docs/api"
+          mkdir -p "$RUNNER_TEMP/ghpages/docs"
+          cp -a docs/api "$RUNNER_TEMP/ghpages/docs/api"
+          touch "$RUNNER_TEMP/ghpages/docs/.nojekyll"
+
+          cd "$RUNNER_TEMP/ghpages"
+          git add docs/api docs/.nojekyll
+          if git diff --cached --quiet; then
+            echo "API docs unchanged; nothing to publish."
+          else
+            git commit -m "Update API docs for ${GITHUB_REF_NAME:-manual run}"
+            git push origin ghpages
+          fi

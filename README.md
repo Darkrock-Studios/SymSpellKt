@@ -1,8 +1,9 @@
 # SymSpell Spell Check Kotlin
 
-![Build Status](https://github.com/wavesonics/SymSpellKt/actions/workflows/ci-build.yml/badge.svg?branch=main)
+![Build Status](https://github.com/Darkrock-Studios/SymSpellKt/actions/workflows/ci-build.yml/badge.svg?branch=main)
 [![Maven Central](https://img.shields.io/maven-central/v/com.darkrockstudios/symspellkt.svg)](https://search.maven.org/artifact/com.darkrockstudios/symspellkt)
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
+[![API Docs](https://img.shields.io/badge/docs-API_reference-blue.svg)](https://darkrock-studios.github.io/SymSpellKt/api/)
 
 [![Kotlin](https://img.shields.io/badge/kotlin-2.0-blue.svg?logo=kotlin)](http://kotlinlang.org)
 
@@ -17,14 +18,19 @@ algorithm. It has been ported from this [Java implementation](https://github.com
 
 `implementation("com.darkrockstudios:symspellkt:3.4.0")`
 
+## Documentation
+
+Full API reference and per-module recipes:
+[**darkrock-studios.github.io/SymSpellKt/api**](https://darkrock-studios.github.io/SymSpellKt/api/).
+
 ## Sample
 
 Try out the sample desktop application:
 
 `gradlew sampleCompose:run`
 
-[Try sample here](https://wavesonics.github.io/SymSpellKt/)
-[![Sample Compose Screenshot](sample.png)](https://wavesonics.github.io/SymSpellKt/)
+[Try sample here](https://darkrock-studios.github.io/SymSpellKt/)
+[![Sample Compose Screenshot](sample.png)](https://darkrock-studios.github.io/SymSpellKt/)
 
 ## SymSpell v6.6 (Bigrams)
 

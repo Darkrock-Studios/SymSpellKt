@@ -1,5 +1,8 @@
 package com.darkrockstudios.symspellkt.api
 
+/**
+ * Computes the edit distance between two strings.
+ */
 interface StringDistance {
 	/**
 	 * Get edit distance between 2 words;

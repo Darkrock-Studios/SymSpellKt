@@ -3,6 +3,9 @@ package com.darkrockstudios.symspellkt.common
 import com.darkrockstudios.symspellkt.api.HashFunction
 import com.goncalossilva.murmurhash.MurmurHash3
 
+/**
+ * Default [HashFunction] backed by MurmurHash3.
+ */
 class Murmur3HashFunction : HashFunction {
 	private val murmurHash = MurmurHash3(SEED)
 

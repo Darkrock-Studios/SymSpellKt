@@ -3,6 +3,19 @@ plugins {
     alias(libs.plugins.kotlin.powerassert)
     alias(libs.plugins.android.library)
     id("module.publication")
+    alias(libs.plugins.dokka)
+}
+
+dokka {
+    moduleName.set("Fdic")
+    dokkaSourceSets.configureEach {
+        includes.from("Module.md")
+        sourceLink {
+            localDirectory.set(rootDir)
+            remoteUrl("https://github.com/Darkrock-Studios/SymSpellKt/blob/main")
+            remoteLineSuffix.set("#L")
+        }
+    }
 }
 
 kotlin {
