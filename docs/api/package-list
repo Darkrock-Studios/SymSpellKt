@@ -1,0 +1,13 @@
+$dokka.format:html-v1
+$dokka.linkExtension:html
+
+module:Fdic
+com.darkrockstudios.fdic
+module:SymSpellKt
+com.darkrockstudios.symspellkt.api
+com.darkrockstudios.symspellkt.common
+com.darkrockstudios.symspellkt.exception
+com.darkrockstudios.symspellkt.impl
+com.goncalossilva.murmurhash
+module:SymSpellKtFdic
+com.darkrockstudios.symspell.fdic

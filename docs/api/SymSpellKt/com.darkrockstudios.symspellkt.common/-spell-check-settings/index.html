@@ -1,0 +1,325 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" charset="UTF-8">
+    <title>SpellCheckSettings</title>
+<link href="../../../images/logo-icon.svg" rel="icon" type="image/svg"><script>var pathToRoot = "../../../";</script>
+    <script>document.documentElement.classList.replace("no-js", "js");</script>
+    <script>const storage = localStorage.getItem("dokka-dark-mode")
+      if (storage == null) {
+        const osDarkSchemePreferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (osDarkSchemePreferred === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      } else {
+        const savedDarkMode = JSON.parse(storage)
+        if (savedDarkMode === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      }
+    </script>
+<script type="text/javascript" src="../../../scripts/sourceset_dependencies.js" async></script>
+<link href="../../../styles/style.css" rel="Stylesheet">
+<link href="../../../styles/main.css" rel="Stylesheet">
+<link href="../../../styles/prism.css" rel="Stylesheet">
+<link href="../../../styles/logo-styles.css" rel="Stylesheet">
+<link href="../../../ui-kit/ui-kit.min.css" rel="Stylesheet">
+<script type="text/javascript" src="../../../scripts/safe-local-storage_blocking.js"></script>
+<script type="text/javascript" src="../../../scripts/navigation-loader.js" async></script>
+<script type="text/javascript" src="../../../scripts/platform-content-handler.js" async></script>
+<script type="text/javascript" src="../../../scripts/main.js" defer></script>
+<script type="text/javascript" src="../../../scripts/prism.js" async></script>
+<script type="text/javascript" src="../../../ui-kit/ui-kit.min.js" defer></script></head>
+<body>
+<div class="root">
+    <header class="navigation theme-dark" id="navigation-wrapper" role="banner">
+<a class="library-name--link" href="../../../index.html" tabindex="1">
+                    SymSpell Kt
+            </a>        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle" type="button">Toggle table of contents
+        </button>
+        <div class="navigation-controls--break ui-kit_mobile-only"></div>
+        <div class="library-version" id="library-version">3.4.0
+        </div>
+        <div class="navigation-controls">
+        <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
+                <button class="platform-tag platform-selector common-like" data-active="" aria-pressed="true" data-filter=":SymSpellKt/commonMain">common</button>
+            <div class="dropdown filter-section--dropdown" data-role="dropdown" id="filter-section-dropdown">
+                <button class="button button_dropdown filter-section--dropdown-toggle" role="combobox" data-role="dropdown-toggle" aria-controls="platform-tags-listbox" aria-haspopup="listbox" aria-expanded="false" aria-label="Toggle source sets"></button>
+                <ul role="listbox" id="platform-tags-listbox" class="dropdown--list" data-role="dropdown-listbox" aria-label="Target filter">
+                    <div class="dropdown--header"><span>Target filter</span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close target filter">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                        <li role="option" class="dropdown--option platform-selector-option common-like" tabindex="0">
+                            <label class="checkbox">
+                                <input type="checkbox" class="checkbox--input" id=":SymSpellKt/commonMain" data-filter=":SymSpellKt/commonMain">
+                                <span class="checkbox--icon"></span>
+                                common
+                            </label>
+                        </li>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </ul>
+            <button class="navigation-controls--btn navigation-controls--btn_theme" id="theme-toggle-button" type="button">Switch theme
+            </button>
+            <div class="navigation-controls--btn navigation-controls--btn_search" id="searchBar" role="button">Search in
+                API
+            </div>
+        </div>
+    </header>
+    <div id="container">
+        <nav id="leftColumn" class="sidebar" data-item-type="SECTION" data-item-config="{&quot;defaultSize&quot;: 280, &quot;minSize&quot;: 200, &quot;maxSize&quot;: 400}">
+            <a class="toc--skip-link" href="#main">Skip to content</a>
+            <div class="dropdown theme-dark_mobile" data-role="dropdown" id="toc-dropdown">
+                <ul role="listbox" id="toc-listbox" class="dropdown--list dropdown--list_toc-list" data-role="dropdown-listbox" aria-label="Table of contents">
+                    <div class="dropdown--header">
+                            <span>
+                                    SymSpell Kt
+                            </span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close table of contents">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                    <div class="sidebar--inner" id="sideMenu"></div>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </nav>
+        <div id="resizer" class="resizer" data-item-type="BAR"></div>
+        <div id="main" data-item-type="SECTION" role="main">
+<div class="main-content" data-page-type="classlike" id="content" pageids="SymSpellKt::com.darkrockstudios.symspellkt.common/SpellCheckSettings///PointingToDeclaration//1340196629">
+  <div class="breadcrumbs"><a href="../../index.html">SymSpellKt</a><span class="delimiter">/</span><a href="../index.html">com.darkrockstudios.symspellkt.common</a><span class="delimiter">/</span><span class="current">SpellCheckSettings</span></div>
+  <div class="cover ">
+    <h1 class="cover"><span>Spell</span><wbr><span>Check</span><wbr><span><span>Settings</span></span></h1>
+    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":SymSpellKt/commonMain"><div class="symbol monospace"><span class="token keyword">data </span><span class="token keyword">class </span><a href="index.html">SpellCheckSettings</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span class="token keyword">val </span>verbosity<span class="token operator">: </span><a href="../-verbosity/index.html">Verbosity</a><span class="token operator"> = </span>Verbosity.Closest<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>topK<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator"> = </span><span class="token constant">10</span><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>lowerCaseTerms<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a><span class="token operator"> = </span><span class="token boolean">true</span><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>maxEditDistance<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a><span class="token operator"> = </span><span class="token constant">2.0</span><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>prefixLength<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator"> = </span><span class="token constant">7</span><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>countThreshold<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a><span class="token operator"> = </span><span class="token constant">1</span><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">var </span>maxLength<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator"> = </span>Int.MAX_VALUE<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">var </span>bigramCountMin<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a><span class="token operator"> = </span>Double.MAX_VALUE<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>ignoreUnknown<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a><span class="token operator"> = </span><span class="token boolean">true</span><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>editFactor<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a><span class="token operator"> = </span><span class="token constant">0.3</span><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>doKeySplit<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a><span class="token operator"> = </span><span class="token boolean">true</span><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>keySplitRegex<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.text/-regex/index.html">Regex</a><span class="token operator"> = </span>"\\s+".toRegex()</span></span><span class="token punctuation">)</span><span class="source-link-wrapper"><span class="source-link" data-element-type="source-link">(<a href="https://github.com/Darkrock-Studios/SymSpellKt/blob/main/SymSpellKt/src/commonMain/kotlin/com/darkrockstudios/symspellkt/common/SpellCheckSettings.kt#L19">source</a>)</span></span></div><p class="paragraph">SpellCheckSetting contains all the setting used by <a href="../../com.darkrockstudios.symspellkt.api/-spell-checker/index.html">com.darkrockstudios.symspellkt.api.SpellChecker</a></p></div></div>
+  </div>
+  <div class="tabbedcontent">
+    <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="CONSTRUCTOR,TYPE,PROPERTY,FUNCTION">Members</button></div>
+    <div class="tabs-section-body">
+      <div data-togglable="CONSTRUCTOR">
+        <h2 class="tableheader">Constructors</h2>
+        <div class="table"><a data-name="321922986%2FConstructors%2F1340196629" anchor-label="SpellCheckSettings" id="321922986%2FConstructors%2F1340196629" data-filterable-set=":SymSpellKt/commonMain"></a>
+          <div class="table-row table-row_content" data-togglable="CONSTRUCTOR" data-filterable-current=":SymSpellKt/commonMain" data-filterable-set=":SymSpellKt/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-spell-check-settings.html"><span>Spell</span><wbr><span>Check</span><wbr><span><span>Settings</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="321922986%2FConstructors%2F1340196629"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":SymSpellKt/commonMain"><div class="symbol monospace"><span class="token keyword">constructor</span><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">verbosity<span class="token operator">: </span><a href="../-verbosity/index.html">Verbosity</a><span class="token operator"> = </span>Verbosity.Closest<span class="token punctuation">, </span></span><span class="parameter ">topK<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator"> = </span><span class="token constant">10</span><span class="token punctuation">, </span></span><span class="parameter ">lowerCaseTerms<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a><span class="token operator"> = </span><span class="token boolean">true</span><span class="token punctuation">, </span></span><span class="parameter ">maxEditDistance<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a><span class="token operator"> = </span><span class="token constant">2.0</span><span class="token punctuation">, </span></span><span class="parameter ">prefixLength<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator"> = </span><span class="token constant">7</span><span class="token punctuation">, </span></span><span class="parameter ">countThreshold<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a><span class="token operator"> = </span><span class="token constant">1</span><span class="token punctuation">, </span></span><span class="parameter ">maxLength<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator"> = </span>Int.MAX_VALUE<span class="token punctuation">, </span></span><span class="parameter ">bigramCountMin<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a><span class="token operator"> = </span>Double.MAX_VALUE<span class="token punctuation">, </span></span><span class="parameter ">ignoreUnknown<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a><span class="token operator"> = </span><span class="token boolean">true</span><span class="token punctuation">, </span></span><span class="parameter ">editFactor<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a><span class="token operator"> = </span><span class="token constant">0.3</span><span class="token punctuation">, </span></span><span class="parameter ">doKeySplit<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a><span class="token operator"> = </span><span class="token boolean">true</span><span class="token punctuation">, </span></span><span class="parameter ">keySplitRegex<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.text/-regex/index.html">Regex</a><span class="token operator"> = </span>"\\s+".toRegex()</span></span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-togglable="PROPERTY">
+        <h2 class="tableheader">Properties</h2>
+        <div class="table"><a data-name="1591559721%2FProperties%2F1340196629" anchor-label="bigramCountMin" id="1591559721%2FProperties%2F1340196629" data-filterable-set=":SymSpellKt/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":SymSpellKt/commonMain" data-filterable-set=":SymSpellKt/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="bigram-count-min.html"><span>bigram</span><wbr><span>Count</span><wbr><span><span>Min</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1591559721%2FProperties%2F1340196629"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":SymSpellKt/commonMain"><div class="symbol monospace"><span class="token keyword">var </span><a href="bigram-count-min.html">bigramCountMin</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a></div><div class="brief "><p class="paragraph">smallest bigram frequency seen; tracked automatically.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="2131142254%2FProperties%2F1340196629" anchor-label="countThreshold" id="2131142254%2FProperties%2F1340196629" data-filterable-set=":SymSpellKt/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":SymSpellKt/commonMain" data-filterable-set=":SymSpellKt/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="count-threshold.html"><span>count</span><wbr><span><span>Threshold</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="2131142254%2FProperties%2F1340196629"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":SymSpellKt/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="count-threshold.html">countThreshold</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a></div><div class="brief "><p class="paragraph">minimum frequency for a word to be considered a correct spelling.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-135310684%2FProperties%2F1340196629" anchor-label="doKeySplit" id="-135310684%2FProperties%2F1340196629" data-filterable-set=":SymSpellKt/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":SymSpellKt/commonMain" data-filterable-set=":SymSpellKt/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="do-key-split.html"><span>do</span><wbr><span>Key</span><wbr><span><span>Split</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-135310684%2FProperties%2F1340196629"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":SymSpellKt/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="do-key-split.html">doKeySplit</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></div><div class="brief "><p class="paragraph">whether multi-word keys are split and stored as bigrams.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="423970737%2FProperties%2F1340196629" anchor-label="editFactor" id="423970737%2FProperties%2F1340196629" data-filterable-set=":SymSpellKt/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":SymSpellKt/commonMain" data-filterable-set=":SymSpellKt/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="edit-factor.html"><span>edit</span><wbr><span><span>Factor</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="423970737%2FProperties%2F1340196629"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":SymSpellKt/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="edit-factor.html">editFactor</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a></div><div class="brief "><p class="paragraph">factor used to derive a word's max possible edit distance from its length.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-527352904%2FProperties%2F1340196629" anchor-label="ignoreUnknown" id="-527352904%2FProperties%2F1340196629" data-filterable-set=":SymSpellKt/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":SymSpellKt/commonMain" data-filterable-set=":SymSpellKt/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="ignore-unknown.html"><span>ignore</span><wbr><span><span>Unknown</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-527352904%2FProperties%2F1340196629"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":SymSpellKt/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="ignore-unknown.html">ignoreUnknown</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></div><div class="brief "><p class="paragraph">keep the original word in the result set when no suggestions are found.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1381996356%2FProperties%2F1340196629" anchor-label="keySplitRegex" id="1381996356%2FProperties%2F1340196629" data-filterable-set=":SymSpellKt/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":SymSpellKt/commonMain" data-filterable-set=":SymSpellKt/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="key-split-regex.html"><span>key</span><wbr><span>Split</span><wbr><span><span>Regex</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1381996356%2FProperties%2F1340196629"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":SymSpellKt/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="key-split-regex.html">keySplitRegex</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.text/-regex/index.html">Regex</a></div><div class="brief "><p class="paragraph">regex used to split keys into words.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1917462932%2FProperties%2F1340196629" anchor-label="lowerCaseTerms" id="1917462932%2FProperties%2F1340196629" data-filterable-set=":SymSpellKt/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":SymSpellKt/commonMain" data-filterable-set=":SymSpellKt/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="lower-case-terms.html"><span>lower</span><wbr><span>Case</span><wbr><span><span>Terms</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1917462932%2FProperties%2F1340196629"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":SymSpellKt/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="lower-case-terms.html">lowerCaseTerms</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></div><div class="brief "><p class="paragraph">whether terms are lowercased before indexing and lookup.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="131384269%2FProperties%2F1340196629" anchor-label="maxEditDistance" id="131384269%2FProperties%2F1340196629" data-filterable-set=":SymSpellKt/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":SymSpellKt/commonMain" data-filterable-set=":SymSpellKt/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="max-edit-distance.html"><span>max</span><wbr><span>Edit</span><wbr><span><span>Distance</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="131384269%2FProperties%2F1340196629"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":SymSpellKt/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="max-edit-distance.html">maxEditDistance</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a></div><div class="brief "><p class="paragraph">maximum edit distance used for lookups.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="966722086%2FProperties%2F1340196629" anchor-label="maxLength" id="966722086%2FProperties%2F1340196629" data-filterable-set=":SymSpellKt/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":SymSpellKt/commonMain" data-filterable-set=":SymSpellKt/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="max-length.html"><span>max</span><wbr><span><span>Length</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="966722086%2FProperties%2F1340196629"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":SymSpellKt/commonMain"><div class="symbol monospace"><span class="token keyword">var </span><a href="max-length.html">maxLength</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">longest term length seen; grown automatically as words are added.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-243394254%2FProperties%2F1340196629" anchor-label="prefixLength" id="-243394254%2FProperties%2F1340196629" data-filterable-set=":SymSpellKt/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":SymSpellKt/commonMain" data-filterable-set=":SymSpellKt/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="prefix-length.html"><span>prefix</span><wbr><span><span>Length</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-243394254%2FProperties%2F1340196629"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":SymSpellKt/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="prefix-length.html">prefixLength</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">length of word prefixes used when generating deletes.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="999832180%2FProperties%2F1340196629" anchor-label="topK" id="999832180%2FProperties%2F1340196629" data-filterable-set=":SymSpellKt/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":SymSpellKt/commonMain" data-filterable-set=":SymSpellKt/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="top-k.html"><span>top</span><wbr><span><span>K</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="999832180%2FProperties%2F1340196629"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":SymSpellKt/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="top-k.html">topK</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">limit on the number of suggestions returned.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-933606363%2FProperties%2F1340196629" anchor-label="verbosity" id="-933606363%2FProperties%2F1340196629" data-filterable-set=":SymSpellKt/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":SymSpellKt/commonMain" data-filterable-set=":SymSpellKt/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="verbosity.html"><span><span>verbosity</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-933606363%2FProperties%2F1340196629"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":SymSpellKt/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="verbosity.html">verbosity</a><span class="token operator">: </span><a href="../-verbosity/index.html">Verbosity</a></div><div class="brief "><p class="paragraph">how many suggestions a lookup returns (default <a href="../-verbosity/-closest/index.html">Verbosity.Closest</a>).</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="footer">
+        <div class="footer--container">
+            <a href="#content" id="go-to-top-link" class="footer--button footer--button_go-to-top"></a>
+            <div class="footer--content">
+                <div>
+                    <span>Generated by </span>
+                    <a class="footer--link footer--link_external" href="https://github.com/Kotlin/dokka">
+                        Dokka
+                    </a>
+                    <div>© 2026 Copyright</div>
+                </div>
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

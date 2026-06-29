@@ -1,0 +1,274 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" charset="UTF-8">
+    <title>com.darkrockstudios.fdic</title>
+<link href="../../images/logo-icon.svg" rel="icon" type="image/svg"><script>var pathToRoot = "../../";</script>
+    <script>document.documentElement.classList.replace("no-js", "js");</script>
+    <script>const storage = localStorage.getItem("dokka-dark-mode")
+      if (storage == null) {
+        const osDarkSchemePreferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (osDarkSchemePreferred === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      } else {
+        const savedDarkMode = JSON.parse(storage)
+        if (savedDarkMode === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      }
+    </script>
+<script type="text/javascript" src="../../scripts/sourceset_dependencies.js" async></script>
+<link href="../../styles/style.css" rel="Stylesheet">
+<link href="../../styles/main.css" rel="Stylesheet">
+<link href="../../styles/prism.css" rel="Stylesheet">
+<link href="../../styles/logo-styles.css" rel="Stylesheet">
+<link href="../../ui-kit/ui-kit.min.css" rel="Stylesheet">
+<script type="text/javascript" src="../../scripts/safe-local-storage_blocking.js"></script>
+<script type="text/javascript" src="../../scripts/navigation-loader.js" async></script>
+<script type="text/javascript" src="../../scripts/platform-content-handler.js" async></script>
+<script type="text/javascript" src="../../scripts/main.js" defer></script>
+<script type="text/javascript" src="../../scripts/prism.js" async></script>
+<script type="text/javascript" src="../../ui-kit/ui-kit.min.js" defer></script></head>
+<body>
+<div class="root">
+    <header class="navigation theme-dark" id="navigation-wrapper" role="banner">
+<a class="library-name--link" href="../../index.html" tabindex="1">
+                    SymSpell Kt
+            </a>        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle" type="button">Toggle table of contents
+        </button>
+        <div class="navigation-controls--break ui-kit_mobile-only"></div>
+        <div class="library-version" id="library-version">3.4.0
+        </div>
+        <div class="navigation-controls">
+        <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
+                <button class="platform-tag platform-selector common-like" data-active="" aria-pressed="true" data-filter=":Fdic/commonMain">common</button>
+                <button class="platform-tag platform-selector common-like" data-active="" aria-pressed="true" data-filter=":Fdic/korgeMain">korge</button>
+                <button class="platform-tag platform-selector common-like" data-active="" aria-pressed="true" data-filter=":Fdic/okioMain">okio</button>
+            <div class="dropdown filter-section--dropdown" data-role="dropdown" id="filter-section-dropdown">
+                <button class="button button_dropdown filter-section--dropdown-toggle" role="combobox" data-role="dropdown-toggle" aria-controls="platform-tags-listbox" aria-haspopup="listbox" aria-expanded="false" aria-label="Toggle source sets"></button>
+                <ul role="listbox" id="platform-tags-listbox" class="dropdown--list" data-role="dropdown-listbox" aria-label="Target filter">
+                    <div class="dropdown--header"><span>Target filter</span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close target filter">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                        <li role="option" class="dropdown--option platform-selector-option common-like" tabindex="0">
+                            <label class="checkbox">
+                                <input type="checkbox" class="checkbox--input" id=":Fdic/commonMain" data-filter=":Fdic/commonMain">
+                                <span class="checkbox--icon"></span>
+                                common
+                            </label>
+                        </li>
+                        <li role="option" class="dropdown--option platform-selector-option common-like" tabindex="0">
+                            <label class="checkbox">
+                                <input type="checkbox" class="checkbox--input" id=":Fdic/korgeMain" data-filter=":Fdic/korgeMain">
+                                <span class="checkbox--icon"></span>
+                                korge
+                            </label>
+                        </li>
+                        <li role="option" class="dropdown--option platform-selector-option common-like" tabindex="0">
+                            <label class="checkbox">
+                                <input type="checkbox" class="checkbox--input" id=":Fdic/okioMain" data-filter=":Fdic/okioMain">
+                                <span class="checkbox--icon"></span>
+                                okio
+                            </label>
+                        </li>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </ul>
+            <button class="navigation-controls--btn navigation-controls--btn_theme" id="theme-toggle-button" type="button">Switch theme
+            </button>
+            <div class="navigation-controls--btn navigation-controls--btn_search" id="searchBar" role="button">Search in
+                API
+            </div>
+        </div>
+    </header>
+    <div id="container">
+        <nav id="leftColumn" class="sidebar" data-item-type="SECTION" data-item-config="{&quot;defaultSize&quot;: 280, &quot;minSize&quot;: 200, &quot;maxSize&quot;: 400}">
+            <a class="toc--skip-link" href="#main">Skip to content</a>
+            <div class="dropdown theme-dark_mobile" data-role="dropdown" id="toc-dropdown">
+                <ul role="listbox" id="toc-listbox" class="dropdown--list dropdown--list_toc-list" data-role="dropdown-listbox" aria-label="Table of contents">
+                    <div class="dropdown--header">
+                            <span>
+                                    SymSpell Kt
+                            </span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close table of contents">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                    <div class="sidebar--inner" id="sideMenu"></div>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </nav>
+        <div id="resizer" class="resizer" data-item-type="BAR"></div>
+        <div id="main" data-item-type="SECTION" role="main">
+<div class="main-content" data-page-type="package" id="content" pageids="Fdic::com.darkrockstudios.fdic////PointingToDeclaration//2005578999">
+  <div class="breadcrumbs"><a href="../index.html">Fdic</a><span class="delimiter">/</span><span class="current">com.darkrockstudios.fdic</span></div>
+  <div class="cover ">
+    <h1 class="cover"><span><span>Package-level</span></span> <span><span>declarations</span></span></h1>
+    <div class="platform-hinted UnderCoverText with-platform-tabs" data-platform-hinted="data-platform-hinted">
+      <div class="platform-bookmarks-row" data-toggle-list="data-toggle-list"><button class="platform-bookmark" data-filterable-current=":Fdic/commonMain" data-filterable-set=":Fdic/commonMain" data-active="" data-toggle=":Fdic/commonMain">common</button><button class="platform-bookmark" data-filterable-current=":Fdic/korgeMain" data-filterable-set=":Fdic/korgeMain" data-toggle=":Fdic/korgeMain">korge</button><button class="platform-bookmark" data-filterable-current=":Fdic/okioMain" data-filterable-set=":Fdic/okioMain" data-toggle=":Fdic/okioMain">okio</button></div>
+<div class="content sourceset-dependent-content" data-active="" data-togglable=":Fdic/commonMain"><p class="paragraph">The <code class="lang-kotlin">.fdic</code> format: the <code class="lang-kotlin">FrequencyDictionary</code> model, <code class="lang-kotlin">FrequencyDictionaryIO</code> read/write, the <code class="lang-kotlin">FrequencyDictionaryFileFormat</code> constants, and the <code class="lang-kotlin">FdicException</code> hierarchy.</p></div><div class="content sourceset-dependent-content" data-togglable=":Fdic/korgeMain"><p class="paragraph">The <code class="lang-kotlin">.fdic</code> format: the <code class="lang-kotlin">FrequencyDictionary</code> model, <code class="lang-kotlin">FrequencyDictionaryIO</code> read/write, the <code class="lang-kotlin">FrequencyDictionaryFileFormat</code> constants, and the <code class="lang-kotlin">FdicException</code> hierarchy.</p></div><div class="content sourceset-dependent-content" data-togglable=":Fdic/okioMain"><p class="paragraph">The <code class="lang-kotlin">.fdic</code> format: the <code class="lang-kotlin">FrequencyDictionary</code> model, <code class="lang-kotlin">FrequencyDictionaryIO</code> read/write, the <code class="lang-kotlin">FrequencyDictionaryFileFormat</code> constants, and the <code class="lang-kotlin">FdicException</code> hierarchy.</p></div>    </div>
+  </div>
+  <div class="tabbedcontent">
+    <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="TYPE">Types</button><button class="section-tab" data-togglable="FUNCTION,EXTENSION_FUNCTION">Functions</button></div>
+    <div class="tabs-section-body">
+      <div data-togglable="TYPE">
+        <h2 class="tableheader">Types</h2>
+        <div class="table"><a data-name="681636664%2FClasslikes%2F-146919613" anchor-label="FdicException" id="681636664%2FClasslikes%2F-146919613" data-filterable-set=":Fdic/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":Fdic/commonMain" data-filterable-set=":Fdic/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-fdic-exception/index.html"><span>Fdic</span><wbr><span><span>Exception</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="681636664%2FClasslikes%2F-146919613"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":Fdic/commonMain"><div class="symbol monospace"><span class="token keyword">sealed </span><span class="token keyword">class </span><a href="-fdic-exception/index.html">FdicException</a> : <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-exception/index.html">Exception</a></div><div class="brief "><p class="paragraph">Base type for all errors raised while reading or writing <code class="lang-kotlin">.fdic</code> files.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-585205489%2FClasslikes%2F-146919613" anchor-label="FdicFormatException" id="-585205489%2FClasslikes%2F-146919613" data-filterable-set=":Fdic/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":Fdic/commonMain" data-filterable-set=":Fdic/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-fdic-format-exception/index.html"><span>Fdic</span><wbr><span>Format</span><wbr><span><span>Exception</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-585205489%2FClasslikes%2F-146919613"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":Fdic/commonMain"><div class="symbol monospace"><span class="token keyword">class </span><a href="-fdic-format-exception/index.html">FdicFormatException</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">msg<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></span></span><span class="token punctuation">)</span> : <a href="-fdic-exception/index.html">FdicException</a></div><div class="brief "><p class="paragraph">Thrown when a <code class="lang-kotlin">.fdic</code> file is malformed or has an unsupported format.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="211500561%2FClasslikes%2F-146919613" anchor-label="FdicValidationException" id="211500561%2FClasslikes%2F-146919613" data-filterable-set=":Fdic/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":Fdic/commonMain" data-filterable-set=":Fdic/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-fdic-validation-exception/index.html"><span>Fdic</span><wbr><span>Validation</span><wbr><span><span>Exception</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="211500561%2FClasslikes%2F-146919613"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":Fdic/commonMain"><div class="symbol monospace"><span class="token keyword">class </span><a href="-fdic-validation-exception/index.html">FdicValidationException</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">msg<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></span></span><span class="token punctuation">)</span> : <a href="-fdic-exception/index.html">FdicException</a></div><div class="brief "><p class="paragraph">Thrown when a dictionary's header fields fail validation.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1469597405%2FClasslikes%2F-146919613" anchor-label="FrequencyDictionary" id="1469597405%2FClasslikes%2F-146919613" data-filterable-set=":Fdic/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":Fdic/commonMain" data-filterable-set=":Fdic/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-frequency-dictionary/index.html"><span>Frequency</span><wbr><span><span>Dictionary</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1469597405%2FClasslikes%2F-146919613"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":Fdic/commonMain"><div class="symbol monospace"><span class="token keyword">data </span><span class="token keyword">class </span><a href="-frequency-dictionary/index.html">FrequencyDictionary</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span class="token keyword">val </span>formatVersion<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator"> = </span>FORMAT_VERSION.toInt()<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>ngrams<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>locale<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>termCount<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>terms<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-mutable-map/index.html">MutableMap</a><span class="token operator">&lt;</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token punctuation">, </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a><span class="token operator">&gt;</span><span class="token operator"> = </span>mutableMapOf&lt;String, Long&gt;()</span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">An in-memory frequency dictionary as decoded from a <code class="lang-kotlin">.fdic</code> file.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-684271990%2FClasslikes%2F-146919613" anchor-label="FrequencyDictionaryFileFormat" id="-684271990%2FClasslikes%2F-146919613" data-filterable-set=":Fdic/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":Fdic/commonMain" data-filterable-set=":Fdic/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-frequency-dictionary-file-format/index.html"><span>Frequency</span><wbr><span>Dictionary</span><wbr><span>File</span><wbr><span><span>Format</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-684271990%2FClasslikes%2F-146919613"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":Fdic/commonMain"><div class="symbol monospace"><span class="token keyword">object </span><a href="-frequency-dictionary-file-format/index.html">FrequencyDictionaryFileFormat</a></div><div class="brief "><p class="paragraph">On-disk constants and header helpers for the <code class="lang-kotlin">.fdic</code> file format.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1911735945%2FClasslikes%2F2005578999" anchor-label="FrequencyDictionaryIO" id="-1911735945%2FClasslikes%2F2005578999" data-filterable-set=":Fdic/commonMain,:Fdic/korgeMain,:Fdic/okioMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":Fdic/commonMain,:Fdic/korgeMain,:Fdic/okioMain" data-filterable-set=":Fdic/commonMain,:Fdic/korgeMain,:Fdic/okioMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-frequency-dictionary-i-o/index.html"><span>Frequency</span><wbr><span>Dictionary</span><wbr><span><span>IO</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1911735945%2FClasslikes%2F2005578999"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted  with-platform-tabs" data-platform-hinted="data-platform-hinted">
+                    <div class="platform-bookmarks-row" data-toggle-list="data-toggle-list"><button class="platform-bookmark" data-filterable-current=":Fdic/commonMain" data-filterable-set=":Fdic/commonMain" data-active="" data-toggle=":Fdic/commonMain">common</button><button class="platform-bookmark" data-filterable-current=":Fdic/korgeMain" data-filterable-set=":Fdic/korgeMain" data-toggle=":Fdic/korgeMain">korge</button><button class="platform-bookmark" data-filterable-current=":Fdic/okioMain" data-filterable-set=":Fdic/okioMain" data-toggle=":Fdic/okioMain">okio</button></div>
+<div class="content sourceset-dependent-content" data-active="" data-togglable=":Fdic/commonMain"><div class="symbol monospace"><span class="token keyword">expect </span><span class="token keyword">object </span><a href="-frequency-dictionary-i-o/index.html">FrequencyDictionaryIO</a></div><div class="brief "><p class="paragraph">Reads and writes <a href="-frequency-dictionary/index.html">FrequencyDictionary</a> data in the <code class="lang-kotlin">.fdic</code> file format.</p></div></div><div class="content sourceset-dependent-content" data-togglable=":Fdic/korgeMain"><div class="symbol monospace"><span class="token keyword">actual </span><span class="token keyword">object </span><a href="-frequency-dictionary-i-o/index.html">FrequencyDictionaryIO</a></div><div class="brief "><p class="paragraph">Reads and writes <a href="-frequency-dictionary/index.html">FrequencyDictionary</a> data in the <code class="lang-kotlin">.fdic</code> file format.</p></div></div><div class="content sourceset-dependent-content" data-togglable=":Fdic/okioMain"><div class="symbol monospace"><span class="token keyword">actual </span><span class="token keyword">object </span><a href="-frequency-dictionary-i-o/index.html">FrequencyDictionaryIO</a></div><div class="brief "><p class="paragraph">Reads and writes <a href="-frequency-dictionary/index.html">FrequencyDictionary</a> data in the <code class="lang-kotlin">.fdic</code> file format.</p></div></div>                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-togglable="EXTENSION_FUNCTION">
+        <h2 class="tableheader">Functions</h2>
+        <div class="table"><a data-name="1809463527%2FFunctions%2F1775219305" anchor-label="readDelimitedString" id="1809463527%2FFunctions%2F1775219305" data-filterable-set=":Fdic/korgeMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":Fdic/korgeMain" data-filterable-set=":Fdic/korgeMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="read-delimited-string.html"><span>read</span><wbr><span>Delimited</span><wbr><span><span>String</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1809463527%2FFunctions%2F1775219305"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted  with-platform-tabs" data-platform-hinted="data-platform-hinted">
+                    <div class="platform-bookmarks-row" data-toggle-list="data-toggle-list"><button class="platform-bookmark" data-filterable-current=":Fdic/korgeMain" data-filterable-set=":Fdic/korgeMain" data-active="" data-toggle=":Fdic/korgeMain">korge</button></div>
+<div class="content sourceset-dependent-content" data-active="" data-togglable=":Fdic/korgeMain"><div class="symbol monospace"><span class="token keyword">fun </span><span data-unresolved-link="korlibs.io.stream/FastByteArrayInputStream///PointingToDeclaration/">FastByteArrayInputStream</span><span class="token punctuation">.</span><a href="read-delimited-string.html"><span class="token function">readDelimitedString</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div></div>                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-862779100%2FFunctions%2F1775219305" anchor-label="writeDelimitedString" id="-862779100%2FFunctions%2F1775219305" data-filterable-set=":Fdic/korgeMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":Fdic/korgeMain" data-filterable-set=":Fdic/korgeMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="write-delimited-string.html"><span>write</span><wbr><span>Delimited</span><wbr><span><span>String</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-862779100%2FFunctions%2F1775219305"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted  with-platform-tabs" data-platform-hinted="data-platform-hinted">
+                    <div class="platform-bookmarks-row" data-toggle-list="data-toggle-list"><button class="platform-bookmark" data-filterable-current=":Fdic/korgeMain" data-filterable-set=":Fdic/korgeMain" data-active="" data-toggle=":Fdic/korgeMain">korge</button></div>
+<div class="content sourceset-dependent-content" data-active="" data-togglable=":Fdic/korgeMain"><div class="symbol monospace"><span class="token keyword">suspend </span><span class="token keyword">fun </span><span data-unresolved-link="korlibs.memory/ByteArrayBuilder///PointingToDeclaration/">ByteArrayBuilder</span><span class="token punctuation">.</span><a href="write-delimited-string.html"><span class="token function">writeDelimitedString</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">str<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></span></span><span class="token punctuation">)</span></div></div>                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="footer">
+        <div class="footer--container">
+            <a href="#content" id="go-to-top-link" class="footer--button footer--button_go-to-top"></a>
+            <div class="footer--content">
+                <div>
+                    <span>Generated by </span>
+                    <a class="footer--link footer--link_external" href="https://github.com/Kotlin/dokka">
+                        Dokka
+                    </a>
+                    <div>© 2026 Copyright</div>
+                </div>
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
