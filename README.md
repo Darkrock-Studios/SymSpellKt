@@ -8,7 +8,7 @@
 [![Kotlin](https://img.shields.io/badge/kotlin-2.0-blue.svg?logo=kotlin)](http://kotlinlang.org)
 
 [![KMP](https://img.shields.io/badge/supported-platforms:-blue.svg?logo=kotlin)](http://kotlinlang.org)
-![badge-jvm] ![badge-android] ![badge-wasm] ![badge-wasmi] ![badge-jsir] ![badge-linux] ![badge-windows] ![badge-mac-x86] ![badge-mac-arm]
+![badge-jvm] ![badge-android] ![badge-wasm] ![badge-wasmi] ![badge-jsir] ![badge-linux-x86] ![badge-linux-arm] ![badge-windows] ![badge-mac-x86] ![badge-mac-arm]
 ![badge-ios] ![badge-ios-sim]
 
 _This is a Kotlin Multiplatform implementation of the [symspell](https://github.com/wolfgarbe/symspell) fuzzy search
@@ -63,7 +63,8 @@ extension functions in an [addon library](SymSpellKtFdic/README.md) for loading 
 [badge-jvm]: http://img.shields.io/badge/-jvm-DB413D.svg?style=flat
 [badge-js]: http://img.shields.io/badge/-js-F8DB5D.svg?style=flat
 [badge-js-ir]: https://img.shields.io/badge/support-[IR]-AAC4E0.svg?style=flat
-[badge-linux]: http://img.shields.io/badge/-linux-2D3F6C.svg?style=flat
+[badge-linux-x86]: http://img.shields.io/badge/-linuxX86-2D3F6C.svg?style=flat
+[badge-linux-arm]: http://img.shields.io/badge/-linuxArm-4A6096.svg?style=flat
 [badge-windows]: http://img.shields.io/badge/-windows-4D76CD.svg?style=flat
 [badge-wasm]: https://img.shields.io/badge/-wasm-624FE8.svg?style=flat
 [badge-wasmi]: https://img.shields.io/badge/-wasi-626FFF.svg?style=flat

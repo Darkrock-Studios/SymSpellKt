@@ -5,7 +5,7 @@ plugins {
 kotlin {
     applyDefaultHierarchyTemplate()
 
-    val nativeTargets = listOf(macosX64(), macosArm64(), linuxX64(), mingwX64())
+    val nativeTargets = listOf(macosX64(), macosArm64(), linuxX64(), linuxArm64(), mingwX64())
     nativeTargets.forEach { target ->
         target.binaries {
             executable {

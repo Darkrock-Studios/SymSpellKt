@@ -26,6 +26,9 @@ jobs:
           #  os: macos-latest
           - target: jvmTest
             os: ubuntu-latest
+          # Kotlin/Native has no Linux arm64 host, so this target is cross-compiled.
+          - target: compileKotlinLinuxArm64 :FdicCli:linkDebugExecutableLinuxArm64
+            os: ubuntu-latest
           #- target: linuxX64Test
           #  os: ubuntu-latest
           #- target: testDebugUnitTest
@@ -42,7 +45,7 @@ jobs:
       with:
         path: |
           ~/.konan
-        key: ${{ runner.os }}-${{ hashFiles('**/.lock') }}
+        key: ${{ runner.os }}-konan-${{ matrix.target }}-${{ hashFiles('gradle/libs.versions.toml') }}
     - name: Set up JDK 17
       uses: actions/setup-java@v3
       with:
