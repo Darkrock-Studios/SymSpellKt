@@ -50,6 +50,8 @@ jobs:
             os: ubuntu-latest
           - target: :SymSpellKt:publishLinuxX64PublicationToSonatypeRepository
             os: ubuntu-latest
+          - target: :SymSpellKt:publishLinuxArm64PublicationToSonatypeRepository
+            os: ubuntu-latest
           - target: :SymSpellKt:publishMingwX64PublicationToSonatypeRepository
             os: windows-latest
           - target: :SymSpellKt:publishWasmJsPublicationToSonatypeRepository
@@ -115,6 +117,8 @@ jobs:
           - target: :Fdic:publishJvmPublicationToSonatypeRepository
             os: ubuntu-latest
           - target: :Fdic:publishLinuxX64PublicationToSonatypeRepository
+            os: ubuntu-latest
+          - target: :Fdic:publishLinuxArm64PublicationToSonatypeRepository
             os: ubuntu-latest
           - target: :Fdic:publishMingwX64PublicationToSonatypeRepository
             os: windows-latest
@@ -182,6 +186,8 @@ jobs:
           - target: :SymSpellKtFdic:publishJvmPublicationToSonatypeRepository
             os: ubuntu-latest
           - target: :SymSpellKtFdic:publishLinuxX64PublicationToSonatypeRepository
+            os: ubuntu-latest
+          - target: :SymSpellKtFdic:publishLinuxArm64PublicationToSonatypeRepository
             os: ubuntu-latest
           - target: :SymSpellKtFdic:publishMingwX64PublicationToSonatypeRepository
             os: windows-latest
